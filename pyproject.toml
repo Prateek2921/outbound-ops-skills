@@ -1,0 +1,40 @@
+[project]
+name = "outbound-ops-skills"
+version = "1.0.0"
+description = "Ten deterministic preflight skills for outbound teams: list hygiene, deliverability, CRM imports, ICP scoring, triage and diagnosis."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Prateek" }]
+keywords = [
+  "outbound",
+  "sales",
+  "lead-generation",
+  "cold-email",
+  "crm",
+  "ai-agent-skills",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Information Technology",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Office/Business",
+]
+
+[project.urls]
+Homepage = "https://github.com/Prateek2921/outbound-ops-skills"
+Changelog = "https://github.com/Prateek2921/outbound-ops-skills/blob/main/CHANGELOG.md"
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+
+[tool.black]
+line-length = 120
+target-version = ["py39"]

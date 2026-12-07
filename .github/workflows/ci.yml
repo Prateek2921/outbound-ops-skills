@@ -1,0 +1,60 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Test on Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Byte-compile every skill script
+        run: python -m compileall -q skills tests
+
+      - name: Run smoke tests
+        run: python tests/smoke_test.py
+
+  windows:
+    name: Test on Windows
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run smoke tests
+        run: python tests/smoke_test.py
+
+  docs:
+    name: Check required files
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify repository files exist
+        run: |
+          set -e
+          for f in README.md LICENSE CONTRIBUTING.md SECURITY.md CHANGELOG.md; do
+            test -s "$f" || { echo "missing: $f"; exit 1; }
+          done
+          test "$(find skills -name SKILL.md | wc -l)" -ge 10
+          echo "docs ok"

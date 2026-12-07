@@ -1,0 +1,7 @@
+﻿Email,Name,Company,Title,Employees,Country,Source,Message,Budget,Timeline,Existing Customer
+sam@bigco.com,Sam Rivera,BigCo,VP Sales,2500,US,Demo request,"We are evaluating tools like yours and need pricing this quarter",$40k,30 days,no
+lee@mid.io,Lee Park,MidCo,Sales Manager,180,US,Pricing page,"Can you send pricing? Also do you integrate with HubSpot?",,,
+ana@small.co,Ana Diaz,SmallCo,Founder,12,US,Contact form,"Interested in a demo when you have time",,,
+stu@uni.edu,Stu Dent,Uni,Student,,US,Newsletter,"I am a student working on a thesis about CRM",,,
+vendor@seo.com,Vic Vendor,SEO Pros,Sales,20,IN,Contact form,"We offer SEO services and can help you rank",,,
+cust@client.com,Cleo Client,Client Inc,Director,800,US,Demo request,"Need to add 5 more seats to our plan",,,

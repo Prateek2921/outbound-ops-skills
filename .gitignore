@@ -1,0 +1,53 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Skill output folders
+out/
+out_*/
+*/out/
+skills/*/out/
+skills/*/out_*/
+
+# Generated reports from ad-hoc runs
+*.log
+report.md
+summary.md
+issues.csv
+leads_clean.csv
+import_ready.csv
+field_map.csv
+scored_leads.csv
+segments.csv
+triage.csv
+priority.md
+routing_rules.csv
+routing_rules.yaml
+checklist.md
+brief.md
+findings.json
+
+# Keep the bundled example outputs if you add them intentionally
+!skills/**/examples/**
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

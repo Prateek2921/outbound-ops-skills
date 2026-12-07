@@ -1,0 +1,56 @@
+name: New skill idea
+description: Propose a preflight or diagnosis skill for outbound work
+title: "[skill] "
+labels: ["enhancement", "new-skill"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Working name
+      placeholder: e.g. Sequence Step Rollout Planner
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What goes wrong today?
+      description: Describe the failure in concrete terms. "People waste an hour" is weaker than "the import fails and they cannot tell which column".
+    validations:
+      required: true
+
+  - type: textarea
+    id: input
+    attributes:
+      label: What would the skill take in?
+      placeholder: A CSV of X plus a short config file
+    validations:
+      required: true
+
+  - type: textarea
+    id: output
+    attributes:
+      label: What should it produce?
+      description: The artifact a user could hand to someone else.
+    validations:
+      required: true
+
+  - type: textarea
+    id: deterministic
+    attributes:
+      label: What part can be deterministic?
+      description: Which checks, scores or transformations belong in a script rather than in the model?
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: fit
+    attributes:
+      label: Fit
+      options:
+        - label: It can run with the standard library only
+          required: false
+        - label: It reads and writes CSV or JSON
+          required: false
+        - label: It produces a verdict plus reasons
+          required: false

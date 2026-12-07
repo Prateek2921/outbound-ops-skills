@@ -1,0 +1,17 @@
+{
+  "name": "Mid-market US SaaS sales leaders",
+  "must_have": {
+    "country": ["US", "CA"],
+    "employee_count": [50, 500]
+  },
+  "score": {
+    "title": {"vp of sales": 30, "vp sales": 30, "head of sales": 25, "sales director": 20, "sales manager": 12, "ceo": 8},
+    "industry": {"saas": 25, "software": 22, "information technology": 15},
+    "technology": {"hubspot": 10, "salesforce": 10, "outreach": 8},
+    "keyword": {"outbound": 10, "pipeline": 6, "quota": 4}
+  },
+  "exclude": {
+    "title": ["intern", "student", "assistant"],
+    "industry": ["staffing", "recruiting"]
+  }
+}

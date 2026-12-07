@@ -1,0 +1,5 @@
+﻿name,email,territories,segments,capacity,timezone,backup
+Ana Silva,ana@acme.com,US-East;US-West,Enterprise,40,America/New_York,
+Ben Okafor,ben@acme.com,EMEA,Enterprise;Mid-Market,35,Europe/London,
+Chen Wu,chen@acme.com,APAC,Mid-Market,30,Asia/Singapore,Ben Okafor
+Dana Lee,dana@acme.com,US-East,Mid-Market,25,America/Chicago,
