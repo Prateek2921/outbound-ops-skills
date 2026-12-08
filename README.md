@@ -4,20 +4,15 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](pyproject.toml)
 [![No dependencies](https://img.shields.io/badge/dependencies-none-brightgreen.svg)](#requirements)
+[![Built by Prateek](https://img.shields.io/badge/built%20by-Prateek-6f42c1.svg)](https://github.com/Prateek2921)
 
 A preflight toolkit for outbound teams. Ten small, deterministic skills that check work **before** it reaches a list, an inbox, a CRM or a call — so the expensive mistake happens on your machine, not in front of a buyer.
 
 Every skill is plain `SKILL.md` instructions plus a stdlib-only Python script. No API keys, no SaaS subscription, no telemetry. Load a skill into your AI agent (Claude Code, Codex, Cursor, OpenCode, or anything that reads `SKILL.md`) and it runs locally.
 
-```
-[lead list] ──▶ Lead List Preflight ──▶ [clean CSV]
-                    │
-[copy + domain] ──▶ Email Deliverability Preflight ──▶ [score + auth checklist]
-                    │
-[any CSV] ──────▶ CRM Import Preflight ──▶ [mapped, validated import file]
-                    │
-[list + ICP] ───▶ ICP Fit Scorer ──▶ [A–D ranked queue]
-```
+![Outbound Ops Skills architecture: a user or agent runs each of the ten preflight skills — grouped into preflight checks, lead prioritization, sales execution and performance analysis — and every run produces a concrete artifact](docs/images/outbound-ops-skills-architecture.png)
+
+*One user or agent, ten skills, a concrete artifact from every run. Diagram generated with [GitDiagram](https://gitdiagram.com/Prateek2921/outbound-ops-skills).*
 
 ## Why these exist
 
@@ -29,6 +24,10 @@ Outbound tooling is usually split between dashboards that only report and script
 - a good list worked in list order instead of fit order
 
 These skills turn each of those into a check with a verdict, a reason, and an artifact you can hand to someone else.
+
+## Who it's for
+
+Solo founders, small RevOps teams and agencies running outbound without a platform budget. If you can run `python` and keep your data in CSV, you can run every skill here. If you'd rather work through an agent, point Claude Code, Codex, Cursor or OpenCode at the skill folder and it will do the running and the explaining.
 
 ## The ten skills
 
@@ -189,6 +188,13 @@ This runs each skill against its bundled example and asserts the expected output
 ## Contributing
 
 Bug reports and new skill ideas are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first. A skill is accepted when it has a deterministic script, a runnable example, a smoke test, and an honest "Limits" section.
+
+## About
+
+Built and maintained by [Prateek](https://github.com/Prateek2921). I wrote these checks for my own outbound work and open-sourced them so small teams can catch the expensive mistake on their own machine, before a list, inbox or CRM does.
+
+- GitHub: [@Prateek2921](https://github.com/Prateek2921)
+- Found a bug or have a skill idea? [Open an issue](https://github.com/Prateek2921/outbound-ops-skills/issues)
 
 ## License
 
